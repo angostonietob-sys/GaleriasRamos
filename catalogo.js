@@ -150,7 +150,7 @@ window.CATALOGO_OBRAS = [
   "2011/EL GOLFISTA 195 X 130 MT 2011.JPG",
   "2011/El Penique 100x100.jpg",
   "2011/EL SUDOR DE LOS CABALLOS 114 X 147 MT 2011.JPG",
-  "2011/IMG_1071 (2).JPG",
+  
   "2011/IMG_1071.JPG",
   "2011/LA EMIGRANTE 114 X 147 MT 2011.JPG",
   "2011/LA PASIÓN ROJA 114 X 147 MT 2011.jpg",
@@ -165,14 +165,11 @@ window.CATALOGO_OBRAS = [
   "2011/VENCANTADORAS DE SERPIENTES 100 X 100 2011.JPG",
   "2011/BESTIARIO  100x100.jpeg",
   "2011/CARTA NO ENVIADA  100x81.jpeg",
-  "2011/El Penique 100x100 - copia (2).jpeg",
-  "2011/El Penique 100x100 - copia (3).jpeg",
-  "2011/El Penique 100x100 - copia (4).jpeg",
-  "2011/El Penique 100x100 - copia.jpeg",
+ 
   "2011/El Penique 100x100.jpeg",
   "2011/Interior de la Lámpara 1.30x97.jpeg",
-  "2011/Paisaje Americano 100x100.jpeg",
-  "2011/Paseo por París 1.46x1.14.jpeg",
+  
+  
   "2018/Andróginon.jpg",
   "2018/CuadroElviejo.jpg",
   "2018/dejala que baile.jpg",
